@@ -379,7 +379,7 @@ The iOS build uses `RootView` directly. The Mac presentation wrapper is conditio
 
 ### Requirements
 
-The Xcode project targets **iOS 26.0** with Swift 6. Use a compatible full Xcode installation for iOS builds. Apple Intelligence must be supported, enabled, and ready for new story generation. Check runtime availability on the intended device or simulator; an installed simulator alone does not guarantee model availability.
+The Xcode project targets **iOS 26.0** with Swift 6. Use Xcode 26.4 or newer for iOS builds. The deployment target remains iOS 26.0; the newer build SDK supplies the model context and token-inspection APIs used by this project. Apple Intelligence must be supported, enabled, and ready for new story generation. Check runtime availability on the intended device or simulator; an installed simulator alone does not guarantee model availability.
 
 The checked-in `Hearsay.xcodeproj` is ready to open. `project.yml` is the XcodeGen source if the project needs regeneration.
 

@@ -1,0 +1,49 @@
+HEARSAY — HONORS MINI PROJECT
+Om Dwivedi | 16010123213
+
+OPEN AND RUN
+1. Extract this ZIP completely.
+2. Double-click Hearsay.xcodeproj inside the extracted Hearsay folder.
+   Open the project file, rather than just opening the folder as loose files.
+3. Select the Hearsay scheme and an available iPhone with iOS 26 or later
+   in Xcode's destination selector.
+4. Press Run (Command-R).
+
+No XcodeGen, package installation, external server, API key, or account
+configuration is needed to build and launch on the iOS Simulator.
+Select an iPhone Simulator, rather than a physical device or generic
+"Any iOS Device" destination. A simulator does not require your own
+paid developer account or a signing team. A physical iPhone may require
+selecting a development team and enabling Developer Mode.
+
+REQUIREMENTS
+Use Xcode 26.4 or newer with its iOS platform support and simulator runtime
+installed. This source project targets iOS 26.0 and Swift 6.
+
+APPLE INTELLIGENCE
+The interface can launch even when the story model is unavailable.
+Creating stories requires Apple Intelligence support, enabled settings,
+and downloaded model assets in the environment used to run the app.
+Check the Narrator status in the app. If unavailable, the app explains
+why and disables Begin. It has no template or cloud fallback.
+
+DEMO
+Choose 1–5 images through Photos or Files. Optionally enter names,
+choose a tone and length, then Begin. Make choices between chapters.
+The Apple Intelligence icon opens the activity log. Completed chapters
+have a trace link. The Library stores finished and unfinished stories.
+
+The code interprets images using Vision and sends text descriptions to
+the local language model. It does not implement emotion recognition.
+
+CONTENTS
+Hearsay/                 Swift source and original app assets
+Hearsay.xcodeproj/        Ready-to-open project and shared Run scheme
+README.md                Detailed technical explanation
+project.yml              Optional XcodeGen specification
+scripts/                 Optional Mac and simulator terminal helpers
+START-HERE.txt           These instructions
+VALIDATION.txt           Exact checks and their results for this package
+
+Recordings, downloaded demonstration photos, voiceovers, executables,
+caches, Git history, and other applications are intentionally excluded.
