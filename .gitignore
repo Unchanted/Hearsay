@@ -1,0 +1,14 @@
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+.DS_Store
+
+# Local walkthrough assets, voiceovers, and rendered videos
+demo/
+
+# Local caches and credentials
+.module-cache/
+.env
+.env.*
+*.pem
